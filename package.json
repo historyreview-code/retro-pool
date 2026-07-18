@@ -1,0 +1,8 @@
+{
+  "name": "retro-pool",
+  "version": "1.0.0",
+  "description": "像素桌球 RETRO POOL - retro arcade billiards game",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
